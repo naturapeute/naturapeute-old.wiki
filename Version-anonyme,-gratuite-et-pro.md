@@ -44,14 +44,13 @@ Des fonctionnalités avancées pour Terrapeute :
 
 |   | anonyme | gratuit | pro |
 |---|:---:|:---:|:---:|
-| Generation de facture | √ | √ | √ |
+| Generation de facture au Tarif 590 | √ | √ | √ |
 | Sans inscription | √ |  |  |
-| Facture conforme Tarif590 | √ | √ | √ |
 | Stockage des informations |  | √ | √ |
 | Gestion des clients |  | 30 | ∞ |
 | Stockage des factures |  | 30 | ∞ |
 | Envoi automatique de facture par mail |  | √ | √ |
-| Facture au logo personalisé |  |  | √ |
+| Facture au logo personnalisé |  |  | √ |
 | Gestion de 2 cabinets |  |  | √ |
 | Changment de date de facturation |  |  | √ |
 | Facture "Snap" en 1 clic (conversion rdv > facture) |  |  | √ |
