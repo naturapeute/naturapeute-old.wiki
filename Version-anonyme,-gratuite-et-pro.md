@@ -1,8 +1,8 @@
 3 versions sont proposée pour Aposto / Terrapeute :
 
-## Anonyme
+## demo
 
-La version anonyme est gratuite et ne demande aucune inscription
+La version _demo_ est gratuite et ne demande aucune inscription
 
 Aposto peut fonctionner en mode "demo".
 Aucune inscription, aucune mémorisation.
@@ -42,10 +42,10 @@ Des fonctionnalités avancées pour Terrapeute :
 
 ## Synthèse Aposto
 
-|   | anonyme | gratuit | pro |
+|   | demo | gratuit | pro |
 |---|:---:|:---:|:---:|
 | Generation de facture au Tarif 590 | √ | √ | √ |
-| Sans inscription | √ |  |  |
+| Anonyme, sans inscription | √ |  |  |
 | Stockage des informations |  | √ | √ |
 | Gestion des clients |  | 30 | ∞ |
 | Stockage des factures |  | 30 | ∞ |
