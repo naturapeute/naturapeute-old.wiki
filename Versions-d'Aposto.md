@@ -1,4 +1,4 @@
-3 versions sont proposée pour Aposto / Terrapeute :
+3 versions sont proposée pour Aposto :
 
 ## demo
 
