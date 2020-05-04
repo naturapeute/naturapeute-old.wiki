@@ -1,0 +1,20 @@
+Version Pro:
+* Multicabinet (2eme cabinets) voir tarification si cabinet supplémentaire
+* Espaces publicitaires (formations, livres etc...)
+* Accès aux conférences
+* Aposto (Pro)
+* Possibilité de créer son site internet
+* Possibilité de louer une tablette
+* Calendrier
+* SMS
+* Swissmed
+* Possibilité de fournir gratuitement à ses proches des invitations aux conférences
+
+
+Version Libre:
+* Présentation dans l'annuaire
+* Recherche par symptômes
+* Entre aide (espace questions/réponses)
+* Aposto
+* Remise sur participation à une conférence
+* Gestion des clients + Partage des fiches de contacts 
