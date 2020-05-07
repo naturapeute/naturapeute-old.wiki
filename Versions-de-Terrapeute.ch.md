@@ -13,6 +13,7 @@ Version Pro:
 
 Version Libre:
 * Présentation dans l'annuaire
+* Import automatique d'une fiche de therapeutes.ch
 * Recherche par symptômes
 * Entre aide (espace questions/réponses)
 * Aposto
