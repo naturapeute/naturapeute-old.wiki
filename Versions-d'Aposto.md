@@ -35,6 +35,10 @@ Elle permet des fonctionnalités d'Aposto :
 - tarif paramétrable par thérapie
 - enregistrement de séances types ?
 - assistance technique
+- récapitulatif des factures
+- Factures groupées
+- Gestion des patients (Importez votre base de données patients)
+- Relance
 
 Des fonctionnalités avancées pour Terrapeute :
 - gratuité aux conférences
