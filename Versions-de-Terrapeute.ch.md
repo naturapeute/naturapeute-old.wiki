@@ -9,6 +9,7 @@ Version Pro:
 * SMS
 * Swissmed
 * Possibilité de fournir gratuitement à ses proches des invitations aux conférences
+* Alerte par sms ou mail des rappels de rendez-vous
 
 
 Version Libre:
