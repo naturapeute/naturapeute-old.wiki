@@ -39,6 +39,7 @@ Elle permet des fonctionnalités d'Aposto :
 - Factures groupées
 - Gestion des patients (Importez votre base de données patients)
 - Relance
+- TVA
 
 Des fonctionnalités avancées pour Terrapeute :
 - gratuité aux conférences
