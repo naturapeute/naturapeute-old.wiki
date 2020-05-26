@@ -7,9 +7,10 @@ Version Pro:
 * Possibilité de louer une tablette
 * Calendrier
 * SMS
-* Swissmed
-* Possibilité de fournir gratuitement à ses proches des invitations aux conférences
-* Alerte par sms ou mail des rappels de rendez-vous
+* 🇨🇭  Swissmed
+* 🎫  Possibilité de fournir gratuitement à ses proches des invitations aux conférences
+* 📆  Alerte par sms ou mail des rappels de rendez-vous
+* 🎁 Utilisation des bons cadeau 
 
 
 Version Libre:
