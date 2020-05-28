@@ -28,5 +28,3 @@
 | Remise sur participation aux conférences |  |  |  |
 |  |  |  |  |
 | APOSTO (Version Limitée) |  |  |  |
-|  |  |  |  |
-| Avec Option APOSTO Version iliimitée = 90frs/an |  |  |  |
