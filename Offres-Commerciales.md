@@ -2,7 +2,7 @@
 
 |  Offre découverte  | Option APOSTO |  Offre Médium  |  Offre Visibilité   ||
 |:---:|:---:|:---:|:---:|:---:|
-| Gratuite | Version illimitée = 90frs/an | Toute l'Offre Aposto Pro (250frs/an ou 25frs/mois) | Toute l'Offre Médium (350 Frs/An ou 30frs/mois) |
+| Gratuite | Version illimitée = 90frs/an | Toute l'Offre découverte (250frs/an ou 25frs/mois) | Toute l'Offre Médium (350 Frs/An ou 30frs/mois) |
 |  |  |  |  |
 | Edition coordonnées (Nom Prénon, photo, Tel, Adresse postal, email) |  | Calendier / Agenda avec synchronisation Aposto |  Présentation du nouveau thérapeute sur les réseaux sociaux|  
 | Ajouter votre site Internet | | Alerte par SMS ou Email des rappels de rendez-vous | 4 Espaces publicitaires/An (Post au choix) sur les réseaux sociaux + page thérapeute + site | 
