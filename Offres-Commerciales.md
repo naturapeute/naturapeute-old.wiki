@@ -3,15 +3,15 @@
 |  Offre découverte  |   Offre Médium  |  Offre Visibilité   | |
 |:---:|:---:|:---:|:---:|
 | Gratuite | Toute l'Offre Aposto Pro (250frs/an ou 25frs/mois) | Toute l'Offre Médium (350 Frs/An ou 30frs/mois) |
-| Edition coordonnées (Nom Prénon, photo, Tel, Adresse postal, email) |  |  |  
-| Ajouter votre site Internet |  |  | 
-| Editer et présenter les services thérapeutiques |  |  | 
-|  Galerie Photos|  |  | 
-| Présenter l'entreprise |  |  |
-| Ajouter un logo |  |  |
+| Edition coordonnées (Nom Prénon, photo, Tel, Adresse postal, email) | Calendier / Agenda avec synchronisation Aposto |  |  
+| Ajouter votre site Internet | Alerte par SMS ou Email des rappels de rendez-vous |  | 
+| Editer et présenter les services thérapeutiques | TOP Référencement des thérapeutes sur le site |  | 
+|  Galerie Photos| Accès gratuits aux conférences (Abonnés + 3 proches) |  | 
+| Présenter l'entreprise | Multicabinet (jusqu'à 3 cabinets) |  |
+| Ajouter un logo | Télécharger le Vcard |  |
 | Ajouter un slogan |  |  |
 | Liens sur les réseaux sociaux |  |  |
-| Localisation sur Google Map (on utilise un autre service que Google Maps) |  |  |
+| Localisation sur Google Map (on utilise un autre service que Google Maps) | APOSTO Pro (Version illimitée) |  |
 | Prix des séances |  |  |
 | Moyens de paiement |  |  |
 | Présence sur la page d’accueil des nouveaux thérapeutes |  |  |
