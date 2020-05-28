@@ -13,8 +13,8 @@ La facture générée est valide et téléchargeable.
 Un thérapeute peut s'enregistrer gratuitement sur Terrapeute.ch et bénéficier des fonctionnalités standard d'Aposto. Sa facture est envoyée au client, il est en copie.
 Il peut alors stocker les informations saisies et bénéficier de :
 - creation de son cabinet
-- gestion de ses clients (<30 ?)
-- stockage de ses factures (< 30/an ?)
+- gestion de ses clients (10
+- stockage de ses factures (10)
 - logo de Terrapeute/Aposto sur la facture ?
 
 Il bénéficie également d'outils complémentaires :
@@ -52,8 +52,8 @@ Des fonctionnalités avancées pour Terrapeute :
 | Generation de facture au Tarif 590 | √ | √ | √ |
 | Anonyme, sans inscription | √ |  |  |
 | Stockage des informations |  | √ | √ |
-| Gestion des clients |  | 30 | ∞ |
-| Stockage des factures |  | 30 | ∞ |
+| Gestion des clients |  | 10 | ∞ |
+| Stockage des factures |  | 10 | ∞ |
 | Envoi automatique de facture par mail |  | √ | √ |
 | Facture au logo personnalisé |  |  | √ |
 | Gestion de 2 cabinets |  |  | √ |
