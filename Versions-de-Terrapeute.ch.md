@@ -16,8 +16,8 @@ Version Pro:
 Version Libre:
 * Présentation dans l'annuaire
 * Import automatique d'une fiche de therapeutes.ch
-* Recherche par symptômes
+* Recherche par symptômes + Thérapies + Thérapeutes
 * Entre aide (espace questions/réponses)
-* Aposto
+* Aposto version gratuite limitée à 10 clients et 10 factures
 * Remise sur participation à une conférence
 * Gestion des clients + Partage des fiches de contacts 
