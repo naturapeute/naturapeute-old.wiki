@@ -1,5 +1,11 @@
 ## Offres 
 
+Le tableau des offres est disponible sur https://docs.google.com/spreadsheets/d/1PziNs3Cy5HQZ7lklNsX_7yCQTk_wzlOZ2SRmOzYWkIM/
+
+
+### En résumé
+
+
 |  Offre découverte  | Option APOSTO Pro|  Offre Médium  |  Offre Visibilité   ||
 |:---:|:---:|:---:|:---:|:---:|
 | Gratuite | Version illimitée = 90frs/an | Toute l'Offre découverte (250frs/an ou 25frs/mois) | Toute l'Offre Médium (350 Frs/An ou 30frs/mois) |
